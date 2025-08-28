@@ -1,0 +1,14 @@
+10/10/2022 10:22:22 PM - WARNING - [elementlib.py:114] - BLENDYN::parse_elements(): Element type output frequency not implemented yet. Skipping...
+10/10/2022 10:22:22 PM - INFO - [nodelib.py:174] - BLENDYN::parse_node(): Parsing node 1
+10/10/2022 10:22:22 PM - INFO - [nodelib.py:207] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 1 not found. Creating it..
+10/10/2022 10:22:22 PM - INFO - [utilslib.py:282] - BLENDYN::parse_body(): Parsing body 1
+10/10/2022 10:22:22 PM - INFO - [utilslib.py:296] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 1. Creating it.
+10/10/2022 10:22:22 PM - WARNING - [elementlib.py:114] - BLENDYN::parse_elements(): Element type struct node dofs not implemented yet. Skipping...
+10/10/2022 10:22:22 PM - WARNING - [elementlib.py:114] - BLENDYN::parse_elements(): Element type struct node eqs not implemented yet. Skipping...
+10/10/2022 10:22:22 PM - WARNING - [elementlib.py:114] - BLENDYN::parse_elements(): Element type struct node labels not implemented yet. Skipping...
+10/10/2022 10:22:22 PM - INFO - [blendyn.py:920] - BLENDYN_OT_read_mbdyn_log_file::execute(): MBDyn model imported successfully
+10/10/2022 10:22:55 PM - WARNING - [blendyn.py:991] - BLENDYN_OT_assign_labels::execute(): MBDyn labels file provided appears to not contain correctly defined labels.
+10/10/2022 10:23:00 PM - INFO - [baselib.py:791] - BLENDYN::set_motion_paths_mov(): Animating frame 1
+10/10/2022 10:23:36 PM - INFO - [baselib.py:791] - BLENDYN::set_motion_paths_mov(): Animating frame 1
+10/10/2022 10:24:38 PM - INFO - [baselib.py:791] - BLENDYN::set_motion_paths_mov(): Animating frame 1
+10/10/2022 10:24:43 PM - INFO - [baselib.py:791] - BLENDYN::set_motion_paths_mov(): Animating frame 1
